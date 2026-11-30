@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.offx366/parseshelf-mcp -->
 
+[![ParseShelf MCP connector](https://glama.ai/mcp/connectors/io.github.offx366/parseshelf-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.offx366/parseshelf-mcp)
+
 Official remote **Model Context Protocol (MCP)** server for [ParseShelf](https://parseshelf.com/amazon-mcp-server/) — giving Claude, ChatGPT, Cursor, Windsurf, VS Code, and custom AI agents instant read-only access to daily Amazon.com (US) Best Sellers data, empirical BSR-to-sales curves, 2026 FBA fee & ROI math, and first-party 14-day AI shopping demand telemetry.
 
 - **Remote Endpoint (Streamable HTTP):** `https://parseshelf.com/mcp`
