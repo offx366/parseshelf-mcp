@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.offx366/parseshelf-mcp",
   "title": "ParseShelf Amazon Best Sellers & Seller Intelligence",
-  "description": "Free Amazon US Best Sellers MCP: 200 lists, BSR sales estimator, 2026 FBA profit & AI demand.",
+  "description": "Free Amazon US Best Sellers MCP: 7 read-only tools for 200 lists, sales, FBA ROI & AI Radar.",
   "repository": {
     "url": "https://github.com/offx366/parseshelf-mcp",
     "source": "github"
   },
   "websiteUrl": "https://parseshelf.com/amazon-mcp-server/",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "remotes": [
     {
       "type": "streamable-http",
